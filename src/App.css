@@ -9,13 +9,14 @@ header {
   justify-content: center;
 }
 
-section {
-  background: linear-gradient(180deg, #17e4b9 0%, #091d24 100%);
-  display: flex;
-  justify-content: center;
-}
-
-section img {
+.container {
+  width: 1000px;
   max-width: 90%;
+  margin: 0 auto;
 }
 
+.events {
+  display: flex;
+  gap: 24px;
+  flex-wrap: nowrap;
+}
